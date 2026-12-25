@@ -1,0 +1,21 @@
+# Never commit dependency caches, generated builds or replay workspaces.
+.lake/
+**/.lake/
+build/
+*.olean
+*.ilean
+*.trace
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+*.bc
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+.DS_Store
+Thumbs.db
